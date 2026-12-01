@@ -1,0 +1,17 @@
+node_modules
+dist
+.env
+.env.*
+
+# 전화번호 등 개인정보가 있는 제출용 서류는 올리지 않습니다
+resume/private/
+
+# 디자인 시안과 로컬 설정
+/mockup-*.html
+/home-*.html
+/orange-home-*.html
+/portfolio-orange.html
+/site-orange.html
+/img/
+/.claude/
+/resume/

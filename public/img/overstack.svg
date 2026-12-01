@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#151329"/>
+<g stroke="#151329" stroke-width="4">
+<path fill="#ff8a33" d="M80 240h40v40H80zM80 280h40v40H80zM120 280h40v40h-40z"/>
+<path fill="#4fd1e0" d="M160 280h40v40h-40zM200 280h40v40h-40zM240 280h40v40h-40zM280 280h40v40h-40z"/>
+<path fill="#f2c94c" d="M200 200h40v40h-40zM240 200h40v40h-40zM200 240h40v40h-40zM240 240h40v40h-40z"/>
+<path fill="#b583f0" d="M120 240h40v40h-40zM160 240h40v40h-40zM160 200h40v40h-40zM120 200h40v40h-40z"/>
+<path fill="#5fd08a" d="M280 240h40v40h-40zM280 200h40v40h-40z"/>
+<path fill="#f06a6a" d="M160 80h40v40h-40zM200 80h40v40h-40zM200 120h40v40h-40zM240 120h40v40h-40z"/>
+</g>
+<text x="200" y="362" text-anchor="middle" font-family="Consolas, monospace" font-size="40" font-weight="700" letter-spacing="4" fill="#fbf3ea">OVERSTACK</text>
+</svg>
