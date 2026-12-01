@@ -35,7 +35,8 @@ export default function Block({ id, className = '', fit = true, children }: Prop
       // 줄이면 폭이 달라져 높이도 바뀌므로, 아직 넘치면 한 번 더 맞춥니다.
       const height = el.getBoundingClientRect().height;
       if (height > room) zoom *= room / height;
-      el.style.zoom = String(Math.max(0.5, zoom));
+      // 글자를 읽을 수 있게 0.8배까지만 줄이고, 그래도 넘치면 블록 안에서 스크롤합니다.
+      el.style.zoom = String(Math.max(0.8, zoom));
     };
     resize();
     document.fonts.ready.then(resize);

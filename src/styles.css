@@ -195,8 +195,11 @@ footer .contact:hover { border-color: var(--orange); }
 .arrow i { width: 11px; height: 11px; border: solid currentColor; border-width: 0 3px 3px 0; }
 .arrow.prev i { transform: rotate(135deg); margin-left: 4px; }
 .arrow.next i { transform: rotate(-45deg); margin-right: 4px; }
-.dot { width: 10px; height: 10px; border-radius: 10px; background: var(--line); transition: width .3s; }
-.dot[aria-current='true'] { width: 30px; background: var(--orange); }
+/* 보이는 점은 10px, 누르는 영역은 24px 이상 */
+.dot { display: grid; place-items: center; width: 24px; height: 24px; margin: 0 -4px; background: none; }
+.dot::before { content: ''; width: 10px; height: 10px; border-radius: 10px; background: var(--line); transition: width .3s; }
+.dot[aria-current='true'] { width: 36px; }
+.dot[aria-current='true']::before { width: 30px; background: var(--orange); }
 
 .page { padding-top: 112px; }
 main > .page { margin-bottom: 80px; }
@@ -303,7 +306,7 @@ footer a { color: var(--orange); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .block:not(.main-block) :is(.block-inner > :not(.hero-copy), .hero-copy > div > *, .stack > div, .triple > div, .timeline > li) { opacity: 1 !important; translate: none !important; transition: none !important; }
-  .slide, .dot, .stack li { transition: none; }
+  .slide, .dot::before, .stack li { transition: none; }
 }
 
 /* 모바일 전용 갤러리: 카드 한 장이 한 화면에 들어옵니다 */
