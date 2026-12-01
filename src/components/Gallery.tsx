@@ -44,12 +44,17 @@ export default function Gallery() {
               <h3>{p.title}</h3>
               <p>{p.summary}</p>
               {p.role && <p className="role-tag">{p.role}</p>}
-              <ul className="chips">{p.tech.map((t) => <li key={t}>{t}</li>)}</ul>
+              <ul className="chips">
+                {p.tech.map((t) => <li key={t}>{t}</li>)}
+                {/* 모바일에서는 앞의 3개만 보이고 나머지는 개수로 */}
+                {p.tech.length > 3 && <li className="more">+{p.tech.length - 3}</li>}
+              </ul>
               <a className="btn fill" href={`#/work/${p.id}`}>자세히 보기</a>
             </div>
           </li>
         ))}
       </ul>
+      <p className="count" aria-hidden="true"><b>{index + 1}</b> / {projects.length}</p>
       <div className="controls">
         <button className="arrow prev" onClick={() => go(index - 1)} disabled={index === 0} aria-label="이전 작업"><i /></button>
         {projects.map((p, i) => (
