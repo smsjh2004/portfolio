@@ -190,7 +190,7 @@ footer .contact:hover { border-color: var(--orange); }
 .shot.katsu { background: #52301c; align-items: flex-start; padding-top: 32px; }
 .shot.katsu img { width: 62%; max-width: 280px; border-radius: 20px 20px 0 0; }
 .shot.ddo { background: #031024; }
-.shot.ddo img { width: 55%; max-width: 240px; }
+.shot.ddo img { width: 55%; max-width: 240px; border-radius: 22%; }
 .info { align-self: center; padding: 36px; }
 .info h3 { font-size: 30px; color: var(--orange); }
 .info p { color: var(--sub); margin-top: 8px; }
