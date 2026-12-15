@@ -116,13 +116,13 @@ footer .contact:hover { border-color: var(--orange); }
 .shots { margin-top: 64px; }
 .shots h2 { font-size: 26px; margin-bottom: 16px; }
 .page .shots ul { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; list-style: none; padding: 0; }
-.page .shots.katsu ul { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.page .shots.katsu ul, .page .shots.ddo ul { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
 .shots img { display: block; width: 100%; border: 1px solid var(--line); border-radius: 14px; }
 .shots a:hover img { border-color: var(--orange); }
 .shots p { margin-top: 6px; font-size: 14px; color: var(--sub); }
 @media (max-width: 760px) {
   .page .shots ul { grid-template-columns: 1fr; }
-  .page .shots.katsu ul { grid-template-columns: 1fr 1fr; }
+  .page .shots.katsu ul, .page .shots.ddo ul { grid-template-columns: 1fr 1fr; }
 }
 
 .history-lead { margin: -16px 0 24px; }
