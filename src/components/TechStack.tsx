@@ -1,5 +1,5 @@
 import {
-  siCss, siExpo, siGit, siGithub, siHtml5, siJavascript, siLinux,
+  siCss, siExpo, siGit, siGithub, siGitlab, siHtml5, siJavascript, siLinux, siNodedotjs,
   siPostgresql, siPython, siReact, siSupabase, siTypescript, siVite,
 } from 'simple-icons';
 import { certificates, stack } from '../data';
@@ -7,7 +7,7 @@ import { certificates, stack } from '../data';
 const icons = {
   html: siHtml5, css: siCss, javascript: siJavascript, typescript: siTypescript, react: siReact,
   vite: siVite, expo: siExpo, python: siPython, linux: siLinux, postgresql: siPostgresql,
-  supabase: siSupabase, git: siGit, github: siGithub,
+  supabase: siSupabase, git: siGit, github: siGithub, gitlab: siGitlab, nodejs: siNodedotjs,
 };
 
 export type IconName = keyof typeof icons;

@@ -4,7 +4,7 @@ import type { IconName } from "./components/TechStack";
 export const profile = {
   name: '신민성',
   shortName: '민성',
-  email: 'smsjh2004@naver.com',
+  email: 'smsjude@naver.com',
   github: 'https://github.com/smsjh2004',
 };
 
@@ -105,11 +105,10 @@ export const history: History[] = [
     kind: 'work',
     note: '2021년 도제교육으로 선취업, 2023년 정식 입사',
     groups: [
-      { title: 'ELSA CLOUD 웹/앱 프론트엔드', items: ['TypeScript와 React 중심의 프론트엔드 개발 참여', '웹: 유지보수, 페이지 개발, 이슈 처리', '앱: React Native 모바일 앱 개발', '사용 편의성을 고려한 UI 개선'] },
-      { title: '개발운영과 QA', items: ['QA 작업 수행', '운영 중인 시스템의 동작 상태 확인', '수집 데이터 검증과 확인', '고객과 소통하며 현장 문제 확인과 대응', '지역본부, 광역 담당자, 유지보수 업체 간 업무 조율과 설치 일정 관리'] },
-      { title: '디바이스 자동 통신 확인 프로그램', items: ['문제: 현장에 설치된 IoT 장비가 늘어나 관리 자동화가 필요', '역할: 단독 개발. Python으로 자동 통신 확인 프로그램 제작 (ChatGPT 활용)', 'Linux 환경에서 장비 접속 확인', '결과: 3,000대가 넘는 장비의 접속 확인을 자동화'] },
-      { title: '승강기 통합관리 플랫폼', items: ['플랫폼 구축·운영 업무 참여', 'AIoT 게이트웨이 설치 현황과 현장별 운영 정보 관리', 'CAN 통신과 장비 로그 분석'] },
-      { title: '데이터 관리', items: ['PostgreSQL 조회와 관리', 'SQL로 현장 데이터 확인', 'Google Sheets 데이터 정리와 검증'] },
+      { title: 'ELSA CLOUD 웹/앱 프론트엔드', items: ['React, TypeScript 기반 웹/앱 개발', '웹: 디바이스 관리, 모니터링, 사용자 관리 화면 구현과 API 연동', '앱: React Native로 설치 일정 관리와 승강기 원격 제어 구현', '사용자 이슈 분석, 화면 오류 수정, UI 개선'] },
+      { title: '개발운영', items: ['현장에 설치된 3,000대 이상 장비의 현황 관리와 이슈 해결', '통신 상태와 장비 로그를 분석해 장애 원인 확인과 조치', '고객 문의 응대, 이슈 확인과 오류 수정', '서비스 유지보수와 기능 개선'] },
+      { title: '디바이스 자동 통신 확인 프로그램', items: ['문제: 3,000대 이상 장비의 통신 상태를 하나씩 확인해야 했음', '역할: Python으로 자동 통신 확인 프로그램 단독 개발', '통신 단절, 연동 오류, 전원·공유기 문제 등 장애 유형 분류', '결과: 점검 시간이 반나절 이상에서 20분으로 단축'] },
+      { title: 'AIoT 게이트웨이 설치와 현장 운영', items: ['장비 3,000대 이상, 설치 현장 1,000곳 이상의 설치 현황 관리', '지역본부, 광역 담당자, 유지보수 업체와 설치 일정 조율', 'CAN 통신과 장비 로그 분석으로 장애 원인 확인', '수작업 자료 취합을 시스템 기반 관리로 전환 지원 (PostgreSQL, SQL, Google Sheets)'] },
     ],
   },
   { period: '2023 ~ 2024', title: '대림대학교', subtitle: '융합소프트웨어학과', note: '회사와 병행하며 주말마다 통학', kind: 'school', groups: [] },
@@ -117,7 +116,7 @@ export const history: History[] = [
 ];
 
 export const embedded = [
-  { title: '장비에 접속합니다', text: 'Python 자동 통신 확인 프로그램을 혼자 개발해 3,000대가 넘는 장비의 접속 확인을 자동화했습니다.', tools: 'Linux, Python' },
+  { title: '장비에 접속합니다', text: 'Python 자동 통신 확인 프로그램을 혼자 개발해 3,000대가 넘는 장비의 접속 확인을 자동화하고, 점검 시간을 반나절 이상에서 20분으로 줄였습니다.', tools: 'Linux, Python' },
   { title: '신호를 읽습니다', text: 'CAN 통신과 장비 로그를 분석해 현장에서 생긴 문제를 확인합니다.', tools: 'CAN, log' },
   { title: '현장까지 연결합니다', text: 'AIoT 게이트웨이 설치 현황을 관리하고, 수집한 데이터를 검증합니다.', tools: 'AIoT gateway, PostgreSQL' },
 ];
@@ -131,6 +130,7 @@ export const stack: { group: string; items: Tech[] }[] = [
       { name: 'TypeScript', icon: 'typescript', main: true },
       { name: 'React', icon: 'react', main: true },
       { name: 'JavaScript', icon: 'javascript' },
+      { name: 'Node.js', icon: 'nodejs' },
       { name: 'HTML', icon: 'html' },
       { name: 'CSS', icon: 'css' },
       { name: 'React Native', icon: 'react' },
@@ -153,6 +153,7 @@ export const stack: { group: string; items: Tech[] }[] = [
       { name: 'PostgreSQL', icon: 'postgresql' },
       { name: 'Supabase', icon: 'supabase' },
       { name: 'Git', icon: 'git' },
+      { name: 'GitLab', icon: 'gitlab' },
       { name: 'GitHub', icon: 'github' },
     ],
   },
